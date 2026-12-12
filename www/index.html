@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>HeyHayYo Crack Hub</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo">
+                <i class="fa-solid fa-bolt-lightning"></i>
+                <span>HeyHayYo <small>v3.0 Crack</small></span>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="app.openSettings()"><i class="fa-solid fa-gear"></i></button>
+            </div>
+        </header>
+
+        <!-- Main Container -->
+        <main class="main-container">
+            <!-- Tab 1: Crack Tool / Mod Menu -->
+            <section id="tab-crack" class="tab-content active">
+                <div class="banner-card">
+                    <div class="banner-info">
+                        <h2>HeyHayYo Bypass Hub</h2>
+                        <p>Kích hoạt VIP, vô cực xu, mở khóa toàn bộ tính năng ẩn trong 1 nốt nhạc! ⚡</p>
+                    </div>
+                    <div class="banner-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                </div>
+
+                <div class="section-title">
+                    <i class="fa-solid fa-sliders"></i> Bảng Mod & Hack (Menu)
+                </div>
+
+                <div class="mod-list">
+                    <div class="mod-item">
+                        <div class="mod-info">
+                            <h4>Vô Cực Xu / Coin (999,999)</h4>
+                            <p>Tự động bơm tiền vào tài khoản game/app</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="mod-coin" onchange="app.toggleMod('coin', this.checked)">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="mod-item">
+                        <div class="mod-info">
+                            <h4>Kích Hoạt VIP Trọn Đời</h4>
+                            <p>Mở khóa toàn bộ huy hiệu, sticker & phòng VIP</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="mod-vip" onchange="app.toggleMod('vip', this.checked)">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="mod-item">
+                        <div class="mod-info">
+                            <h4>Anti-Ban Server Bypass</h4>
+                            <p>Ẩn IP & giả lập thiết bị chống quét tài khoản</p>
+                        </div>
+                        <label class="switch" checked>
+                            <input type="checkbox" id="mod-antiban" checked onchange="app.toggleMod('antiban', this.checked)">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="mod-item">
+                        <div class="mod-info">
+                            <h4>Bỏ Qua Quảng Cáo</h4>
+                            <p>Chặn tất cả pop-up & banner quảng cáo</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" id="mod-ads" onchange="app.toggleMod('ads', this.checked)">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="action-box">
+                    <button class="btn-primary" onclick="app.runCrackSequence()">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> TIẾN HÀNH CRACK NGAY
+                    </button>
+                </div>
+
+                <!-- Console Terminal Log -->
+                <div class="terminal-box">
+                    <div class="terminal-header">
+                        <span><i class="fa-solid fa-terminal"></i> HeyHayYo Terminal Log</span>
+                        <span class="status-dot online"></span>
+                    </div>
+                    <div class="terminal-body" id="terminal-log">
+                        [System] Sẵn sàng kết nối server HeyHayYo...<br>
+                        [System] Chờ lệnh kích hoạt từ bro...
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 2: Mini Games Giải Trí -->
+            <section id="tab-games" class="tab-content">
+                <div class="section-title">
+                    <i class="fa-solid fa-gamepad"></i> Game Xả Stress Khi Crack
+                </div>
+
+                <div class="game-cards">
+                    <div class="game-card" onclick="games.openLuckyWheel()">
+                        <div class="game-icon wheel"><i class="fa-solid fa-dharmachakra"></i></div>
+                        <div class="game-detail">
+                            <h3>Vòng Quay May Mắn</h3>
+                            <p>Quay trúng iPhone 15 Pro Max & Code VIP</p>
+                        </div>
+                    </div>
+
+                    <div class="game-card" onclick="games.openClicker()">
+                        <div class="game-icon clicker"><i class="fa-solid fa-hand-pointer"></i></div>
+                        <div class="game-detail">
+                            <h3>HeyHayYo Clicker</h3>
+                            <p>Click liên tục để nhận xu ảo siêu cuốn</p>
+                        </div>
+                    </div>
+
+                    <div class="game-card" onclick="games.openMemoryGame()">
+                        <div class="game-icon memory"><i class="fa-solid fa-brain"></i></div>
+                        <div class="game-detail">
+                            <h3>Lật Thẻ Trí Nhớ</h3>
+                            <p>Thử tài nhớ hình nhận quà khủng</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tab 3: Kho Tài Nguyên / Giftcode -->
+            <section id="tab-codes" class="tab-content">
+                <div class="section-title">
+                    <i class="fa-solid fa-ticket"></i> Kho Giftcode & Key VIP
+                </div>
+
+                <div class="code-search">
+                    <input type="text" id="searchInput" placeholder="Nhập tên app/game cần tìm code..." oninput="app.filterCodes(this.value)">
+                </div>
+
+                <div class="code-list" id="code-list-container">
+                    <!-- Dynamic populated -->
+                </div>
+            </section>
+
+            <!-- Tab 4: Profile / Stats -->
+            <section id="tab-profile" class="tab-content">
+                <div class="profile-header">
+                    <div class="avatar"><i class="fa-solid fa-user-secret"></i></div>
+                    <h3>Hacker Bro</h3>
+                    <p class="badge-vip"><i class="fa-solid fa-crown"></i> SUPER VIP CRACKER</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h4>999,999</h4>
+                        <p>Xu Hack Được</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>14/14</h4>
+                        <p>App Đã Crack</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>99.9%</h4>
+                        <p>Tỷ Lệ Thành Công</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>∞</h4>
+                        <p>Thời Hạn VIP</p>
+                    </div>
+                </div>
+
+                <div class="tool-actions">
+                    <button class="btn-secondary" onclick="app.clearCache()"><i class="fa-solid fa-trash-can"></i> Xóa Cache & Reset Tool</button>
+                    <button class="btn-secondary" onclick="app.exportConfig()"><i class="fa-solid fa-file-export"></i> Xuất File Config Hack</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <button class="nav-item active" onclick="app.switchTab('crack', this)">
+                <i class="fa-solid fa-bolt"></i>
+                <span>Mod Menu</span>
+            </button>
+            <button class="nav-item" onclick="app.switchTab('games', this)">
+                <i class="fa-solid fa-gamepad"></i>
+                <span>Minigame</span>
+            </button>
+            <button class="nav-item" onclick="app.switchTab('codes', this)">
+                <i class="fa-solid fa-gift"></i>
+                <span>Giftcode</span>
+            </button>
+            <button class="nav-item" onclick="app.switchTab('profile', this)">
+                <i class="fa-solid fa-user-gear"></i>
+                <span>Hồ Sơ</span>
+            </button>
+        </nav>
+
+        <!-- Modals for Mini Games / Notifications -->
+        <div id="modal-overlay" class="modal-overlay" onclick="app.closeModal()">
+            <div class="modal-content" onclick="event.stopPropagation()">
+                <div id="modal-body"></div>
+                <button class="btn-close" onclick="app.closeModal()"><i class="fa-solid fa-xmark"></i> Đóng</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
